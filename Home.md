@@ -1,6 +1,6 @@
 Welcome to the welp wiki!
 
-#Welp Design Documents
+# Welp Design Documents
 [Welp Live]
 
 - [MVP List](https://github.com/ablin2012/welp/wiki/MVP-List)
