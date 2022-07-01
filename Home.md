@@ -4,7 +4,7 @@ Welcome to the welp wiki!
 [Welp Live]
 
 - [MVP List](https://github.com/ablin2012/welp/wiki/MVP-List)
-- [Schema]
+- [Schema](https://github.com/ablin2012/welp/wiki/Schema)
 - [Sample State]
 - [Frontend Routes and Components]
 - [Backend Routes]
