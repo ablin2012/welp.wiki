@@ -3,7 +3,7 @@ Welcome to the welp wiki!
 #Welp Design Documents
 [Welp Live]
 
-- [MVP List]
+- [MVP List](https://github.com/ablin2012/welp/wiki/MVP-List)
 - [Schema]
 - [Sample State]
 - [Frontend Routes and Components]
