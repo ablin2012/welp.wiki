@@ -5,6 +5,6 @@ Welcome to the welp wiki!
 
 - [MVP List](https://github.com/ablin2012/welp/wiki/MVP-List)
 - [Schema](https://github.com/ablin2012/welp/wiki/Schema)
-- [Sample State]
+- [Sample State](https://github.com/ablin2012/welp/wiki/Sample-State)
 - [Frontend Routes and Components]
 - [Backend Routes]
