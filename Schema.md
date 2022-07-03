@@ -44,7 +44,6 @@
 | `id`          | integer   | not null, primary key          |
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `business_id` | integer   | not null, indexed, foreign key |
-| `title`       | string    | not null                       |
 | `body`        | string    | not null                       |
 | `rating`      | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
