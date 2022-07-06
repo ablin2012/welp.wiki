@@ -1,2 +1,20 @@
 # Frontend Routes
-
+* `/`
+  * `Homepage`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/users/:userId/reviews`
+  * `UserReviewsIndex`
+    * `UserReviewsIndexItem`
+* `/businesses/:id`
+  * `BusinessComponent`
+    * `Location`
+      * `Map`
+    * `ReviewsIndex`
+      * `ReviewsIndexItem`
+* `/businesses/:businessId/reviews/new`
+  * `ReviewForm`
+* `/reviews/:reviewId/edit`
+  * `ReviewForm`
