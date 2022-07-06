@@ -8,14 +8,14 @@ Welp, a Yelp clone, is a social networking site that allows users to view and po
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in
 
-### 3. Reviews (07/11/2022, 2 days)
+### 3. Business Pages (07/11/2022, 2 Days)
+* Displays information about a business, including its location, hours, and reviews
+* Users can views a business's page
+
+### 4. Reviews (07/13/2022, 2 days)
 * Logged in users can create reviews
 * Users can view a list of reviews
 * Users can edit existing reviews
-
-### 4. Business Pages (07/13/2022, 2 Days)
-* Displays information about a business, including its location, hours, and reviews
-* Users can views a business's page
 
 ### 5. Search Bar and Filters (07/15/2022, 1 Day)
 * Users can search for a business by name, location, and/or category
