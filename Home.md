@@ -7,4 +7,4 @@ Welcome to the welp wiki!
 - [Schema](https://github.com/ablin2012/welp/wiki/Schema)
 - [Sample State](https://github.com/ablin2012/welp/wiki/Sample-State)
 - [Frontend Routes](https://github.com/ablin2012/welp/wiki/Frontend-Routes)
-- [Backend Routes]
+- [Backend Routes](https://github.com/ablin2012/welp/wiki/Backend-Routes)
